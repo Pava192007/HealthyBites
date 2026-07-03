@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | NutriTrack</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body class="auth-page">
+  <main class="auth-shell">
+    <section class="auth-visual">
+      <span class="brand-mark">NT</span>
+      <h1>NutriTrack</h1>
+      <p>Plan meals, track calories, and understand your nutrition one day at a time.</p>
+      <div class="macro-preview">
+        <span style="width: 48%"></span><span style="width: 32%"></span><span style="width: 20%"></span>
+      </div>
+    </section>
+    <section class="auth-card">
+      <h2>Welcome back</h2>
+      <p class="muted">Use the demo account or your registered email.</p>
+      <form id="loginForm" class="stack-form">
+        <label>Email<input class="form-control" type="email" id="loginEmail" value="demo@nutritrack.com" required></label>
+        <label>Password<input class="form-control" type="password" id="loginPassword" value="demo123" required></label>
+        <button class="btn btn-accent w-100" type="submit">Login</button>
+      </form>
+      <div class="auth-links">
+        <button class="link-button" data-demo-fill type="button">Use demo login</button>
+        <a href="register.html">Create account</a>
+      </div>
+    </section>
+  </main>
+  <div id="toastHost"></div>
+  <script src="js/app.js"></script>
+</body>
+</html>
